@@ -1,0 +1,16 @@
+{
+  "name": "merge-project",
+  "version": "1.0.0",
+  "description": "Merges three pre-sorted integer collections into one ascending array without using any built-in sort function.",
+  "main": "dist/merge.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
